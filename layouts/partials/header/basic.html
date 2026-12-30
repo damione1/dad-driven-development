@@ -150,7 +150,7 @@
   <div class="flex items-center">
     <button
       id="{{ $prefix }}a11y-toggle"
-      aria-label="Open accessibility panel"
+      aria-label="{{ if eq site.Language.Lang "fr" }}Ouvrir les options d'accessibilité{{ else }}Open accessibility panel{{ end }}"
       aria-expanded="false"
       type="button"
       class="text-base hover:text-primary-600 dark:hover:text-primary-400"
@@ -176,7 +176,7 @@
         <button
           id="{{ $prefix }}a11y-close"
           class="text-neutral-500 hover:text-neutral-700 dark:text-neutral-400 dark:hover:text-neutral-200"
-          aria-label="Close a11y panel">
+          aria-label="{{ if eq site.Language.Lang "fr" }}Fermer les options d'accessibilité{{ else }}Close a11y panel{{ end }}">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
           </svg>

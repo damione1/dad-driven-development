@@ -1,9 +1,9 @@
 ---
 title: "Damien GOEHRIG"
 translationKey: "resume"
-seoTitle: "Resume — Lead Data & AI Engineer | Damien Goehrig"
-description: "Lead Data & AI Engineer in Montreal. Experience building Snowflake/dbt platforms and production AI systems, backed by over ten years of software engineering."
-tagline: "Lead Data & AI Engineer | Snowflake · dbt · AI Systems in Production"
+seoTitle: "Resume | Data & AI, Montreal | Damien Goehrig"
+description: "Data & AI in Montreal. Snowflake/dbt platform architecture and production AI systems, backed by over ten years of software development. Experience and contact."
+tagline: "Data & AI | Snowflake architecture · dbt, Terraform · AI agents and systems in production"
 location: "Montreal, QC, Canada"
 
 # Sidebar content
@@ -12,21 +12,25 @@ contact:
   linkedin: "https://www.linkedin.com/in/damiengoehrig"
   github: "https://github.com/Damione1"
 
-summary: "I own the data and AI platform of a consumer lending business, from ingestion to AI systems that make real decisions in production. I set the technical direction, build the platform, and ship the AI products running on top of it. Backed by 10+ years of full-stack engineering (Go, PHP/Symfony, React) that keeps the platform work grounded in production reality."
+summary: "I'm the technical owner of a consumer lender's data and AI platform. I set its Snowflake architecture, build it and maintain it, from ingestion to the AI systems that make decisions in production. I delivered its underwriting decision engine, then the internal factory used to validate and deploy its models. This work rests on 10+ years of full-stack development (Go, PHP/Symfony, React)."
 
 skills:
-  - "Snowflake (SPCS, Cortex, Dynamic Tables)"
+  - "Snowflake architecture (SPCS, Cortex, Dynamic Tables)"
+  - "Snowflake roles & access (RBAC)"
   - "dbt"
   - "Python / FastAPI"
   - "MLOps & Model Lifecycle"
-  - "Applied AI / LLM Pipelines"
+  - "AI agents (Snowflake Cortex, MCP)"
+  - "Applied AI / LLM with human validation"
+  - "AI model evaluation"
   - "CDC & ELT Pipelines"
+  - "Semantic layer & BI"
   - "Terraform & CI/CD"
   - "AWS & GCP"
   - "SQL (PostgreSQL, MySQL, BigQuery)"
   - "Data Governance (Law 25)"
-  - "Go, PHP/Symfony"
-  - "React/Next.js"
+  - "Go, PHP/Symfony, React/Next.js"
+  - "Rust (personal projects)"
 
 languages:
   - name: "Français"
@@ -43,29 +47,17 @@ certifications:
 
 ### Groupe Alesco
 
-#### Lead Data & AI Engineer | Snowflake · MLOps · Applied AI
+#### AI & Data Developer, Platform Technical Owner
 
 _October 2025 - Present | Saint-Hubert, Quebec_
 
-I own the data and AI platform of a consumer lending business: from ingestion to AI systems that make real decisions in production. I set the technical direction, build the platform, and ship the AI products on top of it.
+Technical owner of a consumer lender's data and AI platform: architecture, implementation and maintenance.
 
-**AI in production:**
-
-- Underwriting decision engine (FastAPI on Snowpark Container Services): async API, versioned and hot-swappable decision models, every decision replayable for audit. Spec to production in six weeks.
-- The MLOps lifecycle around it: model registry, pinned versions, promote and rollback tooling, tests before any model reaches production.
-- Document AI pipeline on Snowflake Cortex, with a human validation loop that feeds few-shot learning, so the manual workload shrinks over time.
-
-**The platform underneath:**
-
-- Near-real-time CDC from the operational database to Snowflake, dbt on Dynamic Tables, CI/CD, infrastructure fully in Terraform.
-- Rebuilding legacy business reporting in Snowflake: reverse-engineering KPI definitions that only exist in spreadsheets and PDFs, then turning them into governed pipelines and a semantic layer that BI tools query directly.
-- Secure data sharing with external partners and investors.
-- Privacy and access governance under Quebec's Law 25.
-
-**Leadership:**
-
-- Roadmap and architecture for the Data & AI team, technical arbitration with the product and engineering teams.
-- Internal enablement on two fronts: using AI tools well (Copilot 365, Claude Code), and getting answers out of Snowflake directly instead of waiting on a request queue.
+- **AI in production:** loan underwriting decision engine, and an internal factory to validate and deploy its models.
+- **AI agents:** Snowflake Cortex agents for querying KPIs in plain language, and document processing with human validation.
+- **Platform:** Snowflake architecture, roles and access, near-real-time CDC, dbt, infrastructure in Terraform.
+- **Business data:** legacy reporting rebuilt as governed pipelines, a semantic layer for BI, Law 25 compliance.
+- **Leadership:** roadmap, technical arbitration, helping teams get value from AI tools and Snowflake.
 
 **Stack:** Snowflake (SPCS, Cortex, Dynamic Tables), dbt, Python/FastAPI, AWS, Terraform.
 
@@ -73,15 +65,10 @@ I own the data and AI platform of a consumer lending business: from ingestion to
 
 _February 2024 - October 2025 | Saint-Hubert, Québec_
 
-Design and development of high-performance web applications within an agile team in the alternative financing sector. Active participation in architecture, development, and optimization of critical platforms for customer experience.
+Development and architecture of web applications for alternative financing.
 
-**Technical Expertise:**
-
-- LAMP stack (Symfony, MySQL, Redis, Nginx) and AWS ecosystem
-- Frontend development with React/Next.js
-- Scalable and secure solution architecture
-- Third-party API integration and performance optimization
-- Mentorship and knowledge sharing within the team
+- Symfony, MySQL and Redis back end on AWS, React/Next.js front end.
+- Third-party API integration, performance optimization and mentoring within the team.
 
 ---
 
@@ -90,16 +77,10 @@ Design and development of high-performance web applications within an agile team
 **Backend Software Engineer | Go · gRPC · GCP | Data Collaboration Platform**
 _September 2022 - January 2024 | Montreal, Quebec, Canada_
 
-Development and optimization of the backend for an innovative privacy-first data collaboration platform. Contributing to a solution that meets the highest industry standards in quality, security, and performance.
+Back end of a privacy-first data collaboration platform.
 
-**Technical Expertise:**
-
-- Backend development in Go with gRPC architecture
-- Cloud infrastructure (GCP) and Infrastructure as Code (Terraform)
-- Relational and analytical databases (Postgres, BigQuery)
-- Frontend development with React.js
-- Automated testing and rigorous code reviews
-- Microservices architecture and high-performance APIs
+- Go and gRPC microservices, Postgres and BigQuery, React front end.
+- GCP infrastructure in Terraform, automated testing and code reviews.
 
 ---
 
@@ -108,16 +89,10 @@ Development and optimization of the backend for an innovative privacy-first data
 **Backend Software Engineer | PHP · WordPress · Vue.js | Custom Web Applications**
 _May 2020 - August 2022 | Montreal, Quebec, Canada_
 
-Development of custom web applications for modern institutional websites within a renowned web agency. Specialization in creating complex solutions tailored to specific client needs, with a focus on performance and user experience.
+Custom web applications for institutional websites, at a web agency.
 
-**Technical Expertise:**
-
-- Development of advanced search engines and SSO systems
-- External API integration and authentication systems
-- Performance optimization and large-scale data management
-- Interactive module development with Vue.js
-- Custom WordPress solution architecture
-- PHP/JavaScript stack for scalable web applications
+- Search engines, SSO and external API integration.
+- Custom WordPress solutions and interactive Vue.js modules.
 
 ---
 
@@ -126,17 +101,10 @@ Development of custom web applications for modern institutional websites within 
 **Full Stack Software Engineer & IT Manager | Web Development · Infrastructure · Digital Marketing**
 _July 2017 - May 2020 | Montreal, Canada_
 
-Complete management of the technology ecosystem for a dynamic sports retail company. Responsible for web development, IT infrastructure, and digital marketing strategies, combining technical expertise with creative vision to support company growth.
+Responsible for web, IT infrastructure and digital marketing at a sports retailer.
 
-**Technical and Strategic Expertise:**
-
-- Development and maintenance of main website
-- Creation of custom internal software to optimize operations
-- Computer network management and security
-- Web design and graphic design (web, print, advertising)
-- Development and execution of digital marketing strategies
-- Video content production and multimedia creation
-- Technical support and IT infrastructure
+- Main website and custom internal software.
+- Network, security and technical support, design and content production.
 
 ---
 
@@ -145,7 +113,17 @@ Complete management of the technology ecosystem for a dynamic sports retail comp
 **Web Developer & Digital Marketing Specialist**
 _August 2012 - July 2017 | Various locations in France_
 
-Freelance and agency roles in web development, SEO, and digital marketing. Built foundational expertise in PHP/JavaScript development, WordPress, frontend integration, e-commerce, webmarketing, and multimedia production across multiple client projects and companies.
+Freelance and agency work: PHP/JavaScript development, WordPress, e-commerce, SEO and multimedia production.
+
+---
+
+## Personal Projects
+
+---
+
+- **[Soufflé](https://usesouffle.app)**: native macOS app in Rust for local dictation and meeting transcription.
+- **[Dictation model benchmark](https://usesouffle.app/benchmark/)**: eight local models compared across ten languages, with rules set before the results. Public data and programs.
+- **[Slint Kit](https://slint-kit.dev/)**: UI component library for Rust and Slint.
 
 ---
 

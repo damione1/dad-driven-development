@@ -1,14 +1,14 @@
 ---
 title: "Damien GOEHRIG"
 translationKey: "home"
-seoTitle: "Damien Goehrig | Lead Data & AI Engineer, Montreal"
-description: "Damien Goehrig, data and AI engineer in Montreal. Snowflake, dbt, Python, and AI systems that run in production. Ten years of full-stack development before that."
+seoTitle: "Damien Goehrig | Data & AI, Montreal"
+description: "Damien Goehrig, technical owner of a data and AI platform in Montreal. Data platform architecture (Snowflake, dbt, Python) and AI systems that make decisions in production."
 ---
 
 ## About Me
 
-I work on data and AI platforms. These days that means a lot of Snowflake, dbt and Python, and building AI systems that end up making real decisions in production rather than staying in a notebook.
+I'm the technical owner of a data and AI platform in Montreal. I set its architecture, build it and maintain it, all the way to the AI systems that make real decisions in production, including a loan underwriting engine. I got here after about ten years of full-stack development, mostly in Go and PHP.
 
-Before that, about ten years of full-stack development, mostly Go and PHP. It's probably why I care about the unglamorous parts: what breaks at 3am, what a colleague will have to maintain after me, and whether the thing actually works outside the demo.
+In the age of AI development, code is just an abstraction, and the developer's job is now entirely about architecture. For me, that takes even more rigor: strict types, state machines, tests, and QA that I also hand to agents.
 
-Outside work there's a homelab that got out of hand, a CNC I'm slowly learning to use, and a few side projects in Rust. Some of it ends up on this blog.
+At work, I'm mostly in the cloud, with Snowflake, dbt, Python, AWS and Terraform, and I build AI agents that let business teams query their data. On my own time, it's the opposite: native Rust apps that run locally. [Soufflé](https://usesouffle.app) transcribes my dictation and meetings without my voice leaving the Mac, and [Slint Kit](https://slint-kit.dev/) is the component library I'm building for that kind of interface.
