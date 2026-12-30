@@ -6,7 +6,7 @@ weight = 2
 title = "Damien GOEHRIG"
 
 [params]
-  description = "Damien Goehrig, ingénieur data et IA à Montréal. Snowflake, dbt, Python et des systèmes d’IA en production."
+  description = "Damien Goehrig, responsable technique d'une plateforme data et IA à Montréal. Snowflake, dbt, Python et des systèmes d’IA en production."
   displayName = "FR"
   isoCode = "fr"
   rtl = false
@@ -15,7 +15,7 @@ title = "Damien GOEHRIG"
 [params.author]
   name = "Damien GOEHRIG"
   image = "img/profile.jpg"
-  headline = "Lead Data & IA"
+  headline = "Data & IA"
   bio = "Je construis la plateforme data et les systèmes d'IA qui décident dessus. Snowflake, dbt, Python/FastAPI, Terraform. 10+ ans de développement full-stack en dessous."
   links = [
     { github = "https://github.com/damione1/" },

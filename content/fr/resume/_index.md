@@ -1,9 +1,9 @@
 ---
 title: "Damien GOEHRIG"
 translationKey: "resume"
-seoTitle: "CV — Ingénieur Data & IA | Damien Goehrig"
-description: "Ingénieur Data & IA à Montréal : plateformes Snowflake/dbt, systèmes d’IA en production et plus de dix ans de développement logiciel. Parcours et contact."
-tagline: "Lead Data & IA | Snowflake · dbt · IA en production"
+seoTitle: "CV | Data & IA, Montréal | Damien Goehrig"
+description: "Data & IA à Montréal : architecture de plateformes Snowflake/dbt, systèmes d'IA en production et plus de dix ans de développement logiciel. Parcours et contact."
+tagline: "Data & IA | Architecture Snowflake · dbt, Terraform · Agents et systèmes d'IA en production"
 location: "Montréal, QC, Canada"
 
 # Sidebar content
@@ -12,21 +12,25 @@ contact:
   linkedin: "https://www.linkedin.com/in/damiengoehrig"
   github: "https://github.com/Damione1"
 
-summary: "Je porte la plateforme data et IA d'une entreprise de prêt à la consommation, de l'ingestion jusqu'aux systèmes d'IA qui décident en production. Je définis la direction technique, je construis la plateforme et je livre les produits IA qui tournent dessus. Le tout appuyé sur plus de 10 ans de développement full-stack (Go, PHP/Symfony, React), qui garde le travail de plateforme ancré dans la réalité de la production."
+summary: "Je suis responsable technique de la plateforme data et IA d'une entreprise de prêt à la consommation. J'en définis l'architecture Snowflake, je la construis et je la maintiens, de l'ingestion jusqu'aux systèmes d'IA qui décident en production. J'y ai livré le moteur de décision d'octroi, puis la factory interne qui sert à valider et à déployer ses modèles. Ce travail s'appuie sur plus de 10 ans de développement full-stack (Go, PHP/Symfony, React)."
 
 skills:
-  - "Snowflake (SPCS, Cortex, Dynamic Tables)"
+  - "Architecture Snowflake (SPCS, Cortex, Dynamic Tables)"
+  - "Rôles et accès Snowflake (RBAC)"
   - "dbt"
   - "Python / FastAPI"
   - "MLOps & cycle de vie des modèles"
-  - "IA appliquée / pipelines LLM"
+  - "Agents IA (Snowflake Cortex, MCP)"
+  - "IA appliquée / LLM, avec validation humaine"
+  - "Évaluation de modèles d'IA"
   - "CDC & pipelines ELT"
+  - "Couche sémantique & BI"
   - "Terraform & CI/CD"
   - "AWS & GCP"
   - "SQL (PostgreSQL, MySQL, BigQuery)"
   - "Gouvernance des données (Loi 25)"
-  - "Go, PHP/Symfony"
-  - "React/Next.js"
+  - "Go, PHP/Symfony, React/Next.js"
+  - "Rust (projets personnels)"
 
 languages:
   - name: "Français"
@@ -43,29 +47,17 @@ certifications:
 
 ### Groupe Alesco
 
-#### Lead Data & IA | Snowflake · MLOps · IA appliquée
+#### Développeur IA et data, responsable technique de la plateforme
 
 _Octobre 2025 - Présent | Saint-Hubert, Québec_
 
-Je porte la plateforme data et IA d'une entreprise de prêt à la consommation : de l'ingestion jusqu'aux systèmes d'IA qui décident en production. Je définis la direction technique, je construis la plateforme et je livre les produits IA qui tournent dessus.
+Responsable technique de la plateforme data et IA d'une entreprise de prêt à la consommation : architecture, mise en œuvre et maintenance.
 
-**L'IA en production :**
-
-- Moteur de décision d'octroi (FastAPI sur Snowpark Container Services) : API asynchrone, modèles versionnés et interchangeables à chaud, chaque décision rejouable pour l'audit. De la spec à la production en six semaines.
-- Le cycle de vie MLOps autour : registre de modèles, versions épinglées, outillage de promotion et de rollback, tests avant toute mise en production.
-- Pipeline de traitement documentaire par IA sur Snowflake Cortex, avec une boucle de validation humaine qui alimente le few-shot : le travail manuel décroît de lui-même.
-
-**La plateforme en dessous :**
-
-- CDC quasi temps réel de la base opérationnelle vers Snowflake, dbt sur Dynamic Tables, CI/CD, infrastructure entièrement en Terraform.
-- Reconstruction du reporting métier historique dans Snowflake : rétro-ingénierie de KPI qui n'existent que dans des Excels et des PDF, puis mise en pipelines gouvernés et en couche sémantique interrogée par les outils BI.
-- Partage de données sécurisé avec des partenaires externes et des investisseurs.
-- Gouvernance des accès et de la vie privée (Loi 25).
-
-**Leadership :**
-
-- Roadmap et architecture de l'équipe Data & IA, arbitrage technique avec les équipes produit et développement.
-- Accompagnement interne sur deux fronts : l'usage efficace des outils d'IA (Copilot 365, Claude Code) et l'autonomie sur Snowflake, pour que chacun trouve ses réponses sans passer par une file de demandes.
+- **IA en production :** moteur de décision d'octroi de prêts, et factory interne pour valider et déployer ses modèles.
+- **Agents IA :** agents Snowflake Cortex pour interroger les KPI en langage naturel, et traitement documentaire avec validation humaine.
+- **Plateforme :** architecture Snowflake, rôles et accès, CDC quasi temps réel, dbt, infrastructure en Terraform.
+- **Données métier :** reporting historique reconstruit en pipelines gouvernés, couche sémantique pour la BI, conformité Loi 25.
+- **Leadership :** feuille de route, arbitrages techniques, accompagnement des équipes sur l'IA et Snowflake.
 
 **Stack :** Snowflake (SPCS, Cortex, Dynamic Tables), dbt, Python/FastAPI, AWS, Terraform.
 
@@ -73,15 +65,10 @@ Je porte la plateforme data et IA d'une entreprise de prêt à la consommation :
 
 _Février 2024 - Octobre 2025 | Saint-Hubert, Québec_
 
-Conception et développement d'applications web hautement performantes au sein d'une équipe agile dans le secteur du financement alternatif. Participation active à l'architecture, au développement et à l'optimisation de plateformes critiques pour l'expérience client.
+Développement et architecture d'applications web pour le financement alternatif.
 
-**Expertise technique :**
-
-- Stack LAMP (Symfony, MySQL, Redis, Nginx) et écosystème AWS
-- Développement frontend avec React/Next.js
-- Architecture de solutions évolutives et sécurisées
-- Intégration d'APIs tierces et optimisation de performance
-- Mentorat et partage de connaissances au sein de l'équipe
+- Back-end Symfony, MySQL et Redis sur AWS, front-end React/Next.js.
+- Intégration d'API tierces, optimisation de performance et mentorat dans l'équipe.
 
 ---
 
@@ -90,16 +77,10 @@ Conception et développement d'applications web hautement performantes au sein d
 **Développeur logiciel Backend | Go · gRPC · GCP | Plateforme de collaboration de données**
 _Septembre 2022 - Janvier 2024 | Montréal, Québec, Canada_
 
-Développement et optimisation du backend d'une plateforme innovante de collaboration de données axée sur la confidentialité. Contribution à une solution qui répond aux plus hauts standards de l'industrie en matière de qualité, sécurité et performance.
+Back-end d'une plateforme de collaboration de données axée sur la confidentialité.
 
-**Expertise technique :**
-
-- Développement backend en Go avec architecture gRPC
-- Infrastructure cloud (GCP) et Infrastructure as Code (Terraform)
-- Bases de données relationnelles et analytiques (Postgres, BigQuery)
-- Développement frontend avec React.js
-- Tests automatisés et revues de code rigoureuses
-- Architecture microservices et APIs haute performance
+- Microservices Go et gRPC, Postgres et BigQuery, front-end React.
+- Infrastructure GCP en Terraform, tests automatisés et revues de code.
 
 ---
 
@@ -108,16 +89,10 @@ Développement et optimisation du backend d'une plateforme innovante de collabor
 **Développeur logiciel Backend | PHP · WordPress · Vue.js | Applications web sur mesure**
 _Mai 2020 - Août 2022 | Montréal, Québec, Canada_
 
-Développement d'applications web sur mesure pour des sites institutionnels modernes au sein d'une agence web renommée. Spécialisation dans la création de solutions complexes adaptées aux besoins spécifiques des clients, avec un focus sur la performance et l'expérience utilisateur.
+Applications web sur mesure pour des sites institutionnels, en agence.
 
-**Expertise technique :**
-
-- Développement de moteurs de recherche avancés et systèmes SSO
-- Intégration d'APIs externes et systèmes d'authentification
-- Optimisation de performance et gestion de données à grande échelle
-- Développement de modules interactifs avec Vue.js
-- Architecture de solutions WordPress personnalisées
-- Stack PHP/JavaScript pour applications web évolutives
+- Moteurs de recherche, SSO et intégration d'API externes.
+- Solutions WordPress personnalisées et modules interactifs en Vue.js.
 
 ---
 
@@ -126,17 +101,10 @@ Développement d'applications web sur mesure pour des sites institutionnels mode
 **Développeur logiciel Full Stack & Gestionnaire TI | Développement web · Infrastructure · Marketing numérique**
 _Juillet 2017 - Mai 2020 | Montréal, Canada_
 
-Gestion complète de l'écosystème technologique pour une entreprise dynamique de vente au détail d'articles de sport. Responsable du développement web, de l'infrastructure TI et des stratégies de marketing numérique, combinant expertise technique et vision créative pour supporter la croissance de l'entreprise.
+Responsable du web, de l'infrastructure TI et du marketing numérique d'un détaillant d'articles de sport.
 
-**Expertise technique et stratégique :**
-
-- Développement et maintenance du site web principal
-- Création de logiciels internes sur mesure pour optimiser les opérations
-- Gestion du réseau informatique et sécurité
-- Design web et design graphique (web, imprimé, publicité)
-- Développement et exécution de stratégies de marketing numérique
-- Production de contenu vidéo et création multimédia
-- Support technique et infrastructure TI
+- Site web principal et logiciels internes sur mesure.
+- Réseau, sécurité et support technique, design et production de contenu.
 
 ---
 
@@ -145,7 +113,17 @@ Gestion complète de l'écosystème technologique pour une entreprise dynamique 
 **Développeur web & Spécialiste marketing numérique**
 _Août 2012 - Juillet 2017 | Diverses locations en France_
 
-Mandats en freelance et en agence dans le développement web, le SEO et le marketing numérique. Construction d'une expertise fondamentale en développement PHP/JavaScript, WordPress, intégration frontend, e-commerce, webmarketing et production multimédia à travers de multiples projets clients et entreprises.
+Mandats en freelance et en agence : développement PHP/JavaScript, WordPress, e-commerce, SEO et production multimédia.
+
+---
+
+## Projets personnels
+
+---
+
+- **[Soufflé](https://usesouffle.app/fr/)** : application macOS native en Rust pour la dictée et la transcription de réunions, en local.
+- **[Benchmark de modèles de dictée](https://usesouffle.app/fr/benchmark/)** : huit modèles locaux comparés en dix langues, avec des règles fixées avant les résultats. Données et programmes publics.
+- **[Slint Kit](https://slint-kit.dev/)** : bibliothèque de composants d'interface pour Rust et Slint.
 
 ---
 

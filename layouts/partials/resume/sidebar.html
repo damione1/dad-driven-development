@@ -1,4 +1,6 @@
 {{/* Sidebar resume - cacheable par langue via partialCached */}}
+{{ $fr := eq .Lang "fr" }}
+{{ $colon := cond $fr " :" ":" }}
 <aside class="resume-sidebar">
 
   {{ with .Params.contact }}
@@ -6,23 +8,23 @@
     <h3>Contact</h3>
     <div class="resume-sidebar-content">
       <div style="margin-bottom: 0.75rem;">
-        <a href="{{ "contact/" | relLangURL }}">{{ if eq $.Lang "fr" }}Me contacter{{ else }}Contact me{{ end }}</a>
+        <a href="{{ "contact/" | relLangURL }}">{{ if $fr }}Me contacter{{ else }}Contact me{{ end }}</a>
       </div>
       {{ with .website }}
       <div style="margin-bottom: 0.75rem;">
-        <strong>Website:</strong><br>
+        <strong>{{ if $fr }}Site web{{ else }}Website{{ end }}{{ $colon }}</strong><br>
         <a href="{{ . }}" target="_blank">{{ . }}</a>
       </div>
       {{ end }}
       {{ with .linkedin }}
       <div style="margin-bottom: 0.75rem;">
-        <strong>LinkedIn:</strong><br>
+        <strong>LinkedIn{{ $colon }}</strong><br>
         <a href="{{ . }}" target="_blank">{{ . }}</a>
       </div>
       {{ end }}
       {{ with .github }}
       <div>
-        <strong>GitHub:</strong><br>
+        <strong>GitHub{{ $colon }}</strong><br>
         <a href="{{ . }}" target="_blank">{{ . }}</a>
       </div>
       {{ end }}
@@ -32,7 +34,7 @@
 
   {{ with .Params.summary }}
   <div class="resume-sidebar-section">
-    <h3>Summary</h3>
+    <h3>{{ if $fr }}Résumé{{ else }}Summary{{ end }}</h3>
     <div class="resume-sidebar-content">
       <p style="margin: 0;">{{ . }}</p>
     </div>
@@ -41,7 +43,7 @@
 
   {{ with .Params.skills }}
   <div class="resume-sidebar-section">
-    <h3>Top Skills</h3>
+    <h3>{{ if $fr }}Compétences{{ else }}Top Skills{{ end }}</h3>
     <div class="resume-sidebar-content">
       <ul>
         {{ range . }}
@@ -54,11 +56,11 @@
 
   {{ with .Params.languages }}
   <div class="resume-sidebar-section">
-    <h3>Languages</h3>
+    <h3>{{ if $fr }}Langues{{ else }}Languages{{ end }}</h3>
     <div class="resume-sidebar-content">
       <ul>
         {{ range . }}
-        <li><strong>{{ .name }}:</strong> {{ .level }}</li>
+        <li><strong>{{ .name }}{{ $colon }}</strong> {{ .level }}</li>
         {{ end }}
       </ul>
     </div>
